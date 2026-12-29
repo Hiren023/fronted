@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <form action="">
+
+        <input type="text" placeholder="enter the name:" id="nm">
+        <input type="number" id="num">
+        <button>
+            submit
+        </button>
+    </form>
+
+    <script>
+        function validate() {
+            let name = document.getElementById("").value.trim();
+            let num = document.getElementById("").value.trim();
+
+            let namepat = /^[A-Za-z]+$/;
+            let numpat = /^[0-9]+[10]+$/;
+
+            if (name === "" || !namepat.test(nm)) {
+                alert("this name")
+                return false;
+
+                if (num === "" || !numpat.test(nm)) {
+                    alert("this name")
+                    return false;
+
+                }
+            }
+        }
+    </script>
+</body>
+
+</html>

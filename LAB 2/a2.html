@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>Change Text and Background Color</title>
+<style>
+body {
+text-align: center;
+}
+</style>
+</head>
+<body>
+<h1 id="heading">Current Text: Your Text</h1>
+<button id="changeButton" onclick="changeText()">Change Text</button>
+<button id="changeBackground" onclick="changeBackground()">Change Background</button>
+<script>
+function changeText() {
+document.getElementById("heading").innerHTML = "New Text!";
+}
+function changeBackground() {
+document.body.style.backgroundColor = "blue";
+}
+</script>
+</body>
+</html>
